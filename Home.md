@@ -19,3 +19,6 @@ Tarkvaraarenduse projekt 2026 - Risto Leitalu, Markus Prokuda, Sten Kreek, Marcu
 7. nädal (23.03-29.03) -
 
 8. nädal (30.03-05.04) - 
+
+# Suvepraktika
+
