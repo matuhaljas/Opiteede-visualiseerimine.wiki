@@ -29,5 +29,13 @@ Järgmisel nädalal on plaanis läbi viia disainisessioon kahe õppejõuga. Sell
 
 8. nädal (30.03-05.04) - Lõpetasime ära kasutajalood ning hakkasime tegema vooskeeme. Praktikumi ajal hakkasime mõtlema Lo-Fi prototüüpide tegemisele. Esimese asjana hakkasime tegema testimisülesandeid koos nende ideaalsete lahendustega (nn ideal path). Vaatasime mitmeid erinevaid lehekülgi selleks, et saaks neid visuaalselt näidata testkasutajatele. Otsustasime kasutada prototüüpimiseks Figmat, kuna see osutus meile sobivaks valikuks.
 
+9. nädal (06.04–12.04) – Sel nädalal keskendusime peamiselt oma projekti esitluse loomisele. Panime kokku slaidid, mille eesmärk oli anda ülevaade sellest, kui kaugele oleme projektiga jõudnud, millised probleemid on esinenud ning milliseid edusamme oleme teinud. Jagasime omavahel ära ka rollid ehk leppisime kokku, kes millist slaidi esitleb. Lisaks tegime täiendusi ja parandasime mitmeid kohti oma projekti Google Docs failis, et dokumentatsioon oleks selgem ja professionaalsem.
+
+10. nädal (13.04-19.04) - See nädal töötasime aktiivselt prototüübi kallal. Täiendasime Figmas loodud lahendust, lisades näiteks sisselogimise funktsionaalsuse – (nt pärast sisse logimist kuvatakse kasutajale avalehel võimalus luua uus projekt). Parandasime ja täiendasime ka oma projekti Google Docs faili: muutsime persoonad detailsemaks ning lisasime autentimisega seotud kasutajalood koos vastavate alamkasutajalugudega. Kuna meie lahenduses on graaf interaktiivne, kirjeldasime kõik interaktiivsed elemendid eraldi alamkasutajalugudena (nt 9.1, 9.2 jne). Lisaks panime paika prototüübi esmase testimise korra – iga tiimiliige leiab ühe testkasutaja ning kogub tagasisidet nii puudujääkide kui ka projekti hästi toimivate aspektide kohta.
+
+11. nädal (20.04-26.04) -
+
+12. nädal (27.04- 03.05) -
+
 # Suvepraktika
 
