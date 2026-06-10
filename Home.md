@@ -39,5 +39,32 @@ Järgmisel nädalal on plaanis läbi viia disainisessioon kahe õppejõuga. Sell
 
 13. nädal (04.05-10.05) - Sel nädalal valmistasime ette 2. suvepraktika slided, lõpetasime sissejuhatus infosüsteemidesse projekti faili korrastamise, täiustasime HiFi prototüüpi ning analüüsisime HiFi prototüüpi testijate tagasiside põhjal. Jällegi oli probleemiks, AI krediitide puudus prototüübi muutmistel, kuid leidsime, et duubeldades eelnev projekt unustati eelnevad kasutatud krediidid ja saime vabamalt teha täpsemaid muudausi, lisaks aitas prompti põhjalikum läbi mõtestamine. Saime vastuste põhjal teada, et süsteem on arusaadav ja lihtne kasutada. Vastused näitasid, et kasutajad vajasid eelnevat teadmist või selgistust projekti mõistmiseks. Visuaalne pool on üsnagi positiivne, kuid viitab lehe keerukusele ja kindlasti asi mida peab arendades silmas pidama. Avaldati ka soovitusi funktsionaalsuse või navigeerimisvõimaluste lisamiseks. Arendamisel saame tegeleda visualiseerimise loetavuse parandamisega, navigeerimise lihtsustamisega ning interaktiivsete vihjete lisamisele.
 
+# Eksamiperiood
+
+16. nädal (25.05-31.05) - Sel nädalal kohtusime veelkord kliendiga. Kliendiga rääkides tuli veel mitu erinevat soovitust näiteks spiraali värvi muutmise igal erineval kooliastmel, skillbitside ja knowbitside liigutamine õpiteemade alla ning õpiteemade spiraali tekitamise. Siis ta seletas lahti veelkord õppekavade loogika. Lõpuks uuris ta suvepraktika kohta ning andis teada millal tal on võimalik meile tulla soovitusi andma.
+
 # Suvepraktika
 
+## 8. juuni
+
+Risto: Esimesel päeval veel koodi kirjutada ei saanud, sest meil oli vaja kirja panna Scrumi plaan ning muid meievahelisi kokkuleppeid. Seda tehes otsustati, et ma osalen backendi tegemises. Kuna seda teeme Javaga, siis mul oli vaja õiged tööriistad alla laadida ning natukene tutvuda. Töö läks sujuvalt ning kuna meil oli osa tööst varem tehtud, siis lõpetasime päeva varem, et saaksime järgmisel päeval tööga alustada.
+
+Markus: Koodi ei kirjutanud, aga saime grupiga kokku ja arutasime edaspidiseid plaane.
+
+Sten: Koodi kirjutamist ei olnud. Saime tiimiga kokku, et arutada tulevaseid etappe. Kuna tiimijuhti ei olnud, ei hakanud teemasid jagama.
+
+Uku: Tegelesime projekti dokumentatsiooni/spikri loomisega ja jaotasime teatud määral juba ära ülesanded. Pärast seda tegelesin peamiselt sülearvutis oma töökeskkonna, vajalike draiverite, liideste jne ülesseadmisega. 
+
+Marcus: Leppisin kokku kliendiga kohtumise kolmapäevaks.
+
+## 9. juuni
+
+Risto: Päeva alguses tegelesin korra projekti päevikudokumendi korrastamisega. Hiljem tegelesin JSON faili importimise meetodite uurimisega. Sellega oli suuri probleeme, sest kliendi JSON ning tema poolt antud JSONI infot sisalduval veebilehel on nähtavalt erinevusi. Kahjuks täna klient ei jõudnud kohale, seega ma ei saanud temalt selle kohta soovitusi küsida. Küsisin Ukult, et ta prooviks tehisintellektiga mõne lahenduse teha, kuid meie ei saa frontendi olukorraga veel testida, et kas see sobib. Tegin ka korra frontendis väikseid muudatusi, sest backendiga väga teha veel polnud.
+
+Markus: Päev algas kell 10 ja alustasime koosolekuga. Panime paika, kes millega tegeleb, mida tahame reedeks valmis saada, mis keelt kasutame jne. Tegin veebilehele Firebase baasil googlega sisselogimise ja database, kus on kirjas kõik, kes on sisse loginud ja mis kell nad viimati sisse logisid. Tegin interaktiivse sisselogimise lehe ja “Dashboard” lehe, kuhu viib peale sisse logimist. 
+
+Sten: Päev algas ühise koosolekuga, kus arutasime tulevaseid etappe ja mida iga inimene hakkab tegema. Jõudes klassi installisin kõik vajalikud programmid arvutisse ja hakkasin avalehte tegema. Sain üsna kiiresti avalehe koodi kirjutatud, kuid pidin 1-1.5 tundi tegelema vigadega. Kui kõik vead parandasin, ühendasin enda avalehe Markuse sisselogimislehega. Kontrollisime üksteise koodi ja aitasime, kui vaja.
+
+Uku: Päeva esimeses pooles tegelesin peamiselt Spring Booti ja PostgreSQL-i ülesse seadmisega, mis võttis veidi kauem kui eeldasin teatud probleemide ilmnemise tõttu. Lisaksin aitasin leida lahendust JSON export/import/read/sort probleemile, millega tegeles peamiselt Risto.
+
+Marcus: Koosolekul jagasin päeva ülesanded meeskonnaliikmetele ja määrasin üldiselt, kes millele keskendub. Jagasin ülejäänud meeskonnaga githubi repositooriumi. Otsustasin, et teeme sprindi kahes osas ehk nädala kaupa. Täitsin scrumi backlogi ja selle nädalast sprinti. Alustasin andmete visualiseerimise uurimist. Jõudsin otsusele, et kasutan Three.js-i andmete visualiseerimiseks.
