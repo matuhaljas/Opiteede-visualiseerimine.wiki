@@ -46,7 +46,6 @@ Järgmisel nädalal on plaanis läbi viia disainisessioon kahe õppejõuga. Sell
 # Suvepraktika
 
 ## 8. juuni
-
 Risto: Esimesel päeval veel koodi kirjutada ei saanud, sest meil oli vaja kirja panna Scrumi plaan ning muid meievahelisi kokkuleppeid. Seda tehes otsustati, et ma osalen backendi tegemises. Kuna seda teeme Javaga, siis mul oli vaja õiged tööriistad alla laadida ning natukene tutvuda. Töö läks sujuvalt ning kuna meil oli osa tööst varem tehtud, siis lõpetasime päeva varem, et saaksime järgmisel päeval tööga alustada.
 
 Markus: Koodi ei kirjutanud, aga saime grupiga kokku ja arutasime edaspidiseid plaane.
@@ -57,14 +56,44 @@ Uku: Tegelesime projekti dokumentatsiooni/spikri loomisega ja jaotasime teatud m
 
 Marcus: Leppisin kokku kliendiga kohtumise kolmapäevaks.
 
-## 9. juuni
+Meeskond: Esimesel päeval koodi ei kirjutatud, vaid meeskond sai kokku, et arutada edasisi etappe ja panna paika Scrumi plaan ning omavahelised kokkulepped. Kuna tiimijuhti kohal ei olnud, siis lõplikku teemade jaotamist ei toimunud, kuid teatud määral jagati ülesanded juba ära. Frontendi ja backendi rollidest otsustati, et üks liikmetest hakkab tegelema Javal põhineva backendiga. Suur osa ajast kulutati tehnilisele ettevalmistusele ehk töökeskkondade, vajalike programmide, draiverite ja liideste ülesseadmisele ning dokumentatsiooni loomisele. Suhtluse osas saavutati oluline kokkulepe, kuna kliendiga lepiti kokku kohtumine kolmapäevaks. Töö sujus kiiresti ja kuna osa ettevalmistusi oli juba varem tehtud, lõpetati päev plaanitust varem. Homme on meeskonnal plaanis alustada reaalse arendustöö ja koodi kirjutamisega. 
 
+## 9. juuni
 Risto: Päeva alguses tegelesin korra projekti päevikudokumendi korrastamisega. Hiljem tegelesin JSON faili importimise meetodite uurimisega. Sellega oli suuri probleeme, sest kliendi JSON ning tema poolt antud JSONI infot sisalduval veebilehel on nähtavalt erinevusi. Kahjuks täna klient ei jõudnud kohale, seega ma ei saanud temalt selle kohta soovitusi küsida. Küsisin Ukult, et ta prooviks tehisintellektiga mõne lahenduse teha, kuid meie ei saa frontendi olukorraga veel testida, et kas see sobib. Tegin ka korra frontendis väikseid muudatusi, sest backendiga väga teha veel polnud.
 
 Markus: Päev algas kell 10 ja alustasime koosolekuga. Panime paika, kes millega tegeleb, mida tahame reedeks valmis saada, mis keelt kasutame jne. Tegin veebilehele Firebase baasil googlega sisselogimise ja database, kus on kirjas kõik, kes on sisse loginud ja mis kell nad viimati sisse logisid. Tegin interaktiivse sisselogimise lehe ja “Dashboard” lehe, kuhu viib peale sisse logimist. 
 
-Sten: Päev algas ühise koosolekuga, kus arutasime tulevaseid etappe ja mida iga inimene hakkab tegema. Jõudes klassi installisin kõik vajalikud programmid arvutisse ja hakkasin avalehte tegema. Sain üsna kiiresti avalehe koodi kirjutatud, kuid pidin 1-1.5 tundi tegelema vigadega. Kui kõik vead parandasin, ühendasin enda avalehe Markuse sisselogimislehega. Kontrollisime üksteise koodi ja aitasime, kui vaja.
+Sten: Päev algas ühise koosolekuga, kus arutasime tulevaseid etappe ja mida iga inimene hakkab tegema. Jõudes klassi installisin kõik vajalikud programmid arvutisse ja hakkasin avalehte tegema. Sain üsna kiiresti avalehe koodi kirjutatud, kuid pidin 1-1.5 tundi tegelema vigadega. Kui kõik vead parandasin, ühendasin enda avalehe Markuse sisselogimislehega. Kontrollisime üksteise koodi ja aitasime, kui vaja. Homme plaanin jätkata frontend arendusega.
 
-Uku: Päeva esimeses pooles tegelesin peamiselt Spring Booti ja PostgreSQL-i ülesse seadmisega, mis võttis veidi kauem kui eeldasin teatud probleemide ilmnemise tõttu. Lisaksin aitasin leida lahendust JSON export/import/read/sort probleemile, millega tegeles peamiselt Risto.
+Uku: Päeva esimeses pooles tegelesin peamiselt Spring Booti ja PostgreSQL-i ülesse seadmisega, mis võttis veidi kauem kui eeldasin teatud probleemide ilmnemise tõttu. Lisaksin aitasin leida lahendust JSON export/import/read/sort probleemile, millega tegeles peamiselt Risto. 
 
-Marcus: Koosolekul jagasin päeva ülesanded meeskonnaliikmetele ja määrasin üldiselt, kes millele keskendub. Jagasin ülejäänud meeskonnaga githubi repositooriumi. Otsustasin, et teeme sprindi kahes osas ehk nädala kaupa. Täitsin scrumi backlogi ja selle nädalast sprinti. Alustasin andmete visualiseerimise uurimist. Jõudsin otsusele, et kasutan Three.js-i andmete visualiseerimiseks.
+Marcus: Koosolekul jagasin päeva ülesanded meeskonnaliikmetele ja määrasin üldiselt, kes millele keskendub. Jagasin ülejäänud meeskonnaga githubi repositooriumi. Otsustasin, et teeme sprindi kahes osas ehk nädala kaupa.Täitsin scrumi backlogi ja selle nädalast sprinti. Alustasin andmete visualiseerimise uurimist. Jõudsin otsusele, et kasutan Three.js-i andmete visualiseerimiseks.
+
+Meeskond: Päeva alguses planeeriti koosolekul nädalased eesmärgid ja jagati rollid. Frontendis arendati valmis avaleht, sisselogimisleht ja töölaud ning alustati andmete visualiseerimise uurimist. Backendis seadistati arenduskeskkonnad ja andmebaas, mis võttis tehniliste tõrgete tõttu oodatust kauem aega. Suurimaks takistuseks kujunes JSON-failide importimine, sest kliendi antud andmed ei kattunud veebilehe infoga. Kuna klient kohale ei jõudnud, jäi see mure lahendamata ning backendiga tegelejad pidid ajutiselt aitama frontendis. Positiivse poole pealt oli meeskonnasisene koostöö ja ühine koodi kontrollimine väga tulemuslik. Edaspidi on plaanis JSON-i probleemi tõttu kliendiga eraldi ühendust võtta. Homme keskendutakse eelkõige frontendi edasiarendamisele ning selle ühendamisele backendiga, et alustada ühist testimist. 
+
+## 10. juuni
+Risto: Päeva alguses saabusin teistest veidi varem, seega kasutasin seda aega selleks, et veelkord lisada päevikudokumenti tänase päeva ning selle täitmiskohad. Siis lisasin kõik meie varasemad päeviku sissekanded Githubi Wikisse. Testisin päeva jooksul kuidas kasutada Jacksonit, et meie JSON faili importida. Sain lõpuks kindlalt teada, et Jacksoni library sobib meie projekti jaoks ideaalselt. Homme pean vaatama, et kas see suudab ka eksportida meie faili samas formaadis ning siis viimaks saan hakata koodi lisama selle jaoks projektile.
+
+Markus: Alustasime koosolekuga, rääkisime, mis keegi tegema hakkab. Tegelesin sellega, et dashboardil “Minu projektid” all näitaks kõiki projekte, mis on tehtud. Lisasin selle, et sisselogimata ei saa minna teistele lehtedele peale avalehe. Ühendasin NewCurriculum ja “Uus õppekava” nupu ja et ta teeks igale õppekavale uue lehe.
+
+Sten: Päev algas frontend arendusega. Jätkasin avalehe arendusega ning lisasin selle sisu. Enne lõunat selgus, et Markus hakka samuti avalehte ja dashboardi tegema. Andsin avalehe töö Markusele edasi ja keskendusin uue õppekava lehe loomisel, kus tegin päise, otsingu, vahekaardi ning jaga, muuda ja filtri nuppude funktsionaalsuse modaalidena. Päeva jooksul tekkis mitu erinevat errorit Git Bashis mergimisega, kuna tiimikaaslased pushasid samal ajal muudatusi. Need errorid lahendasin käsitsi.
+
+Uku: Tegelesin backendi täiustamisega (Firebase’i )
+
+Marcus: Päeva esimeses osas jagasin esimesed ülesanded päevaks, kellel oli eelnevast päevast midagi pooleli jätkasid sellega. Täiendasin scrumi, et meeskonna liikmed saaksid päeva vältel täita ülesandeid paralleelselt üksteisega. Uurisin veel edasi Three.js-i kohta ja alustasin esmase sisse kodeeritud andmete visualiseerimisega. Päris palju aega kulub raamistiku dokumentatsiooni lugemisele, et leida funktsiooni, mida parasjagu vaja on.
+
+Meeskond: Päev algas ühise koosolekuga, kus jagati päeva esimesed ülesanded, täiendati Scrumi paralleelseks tööks ning projektijuht alustas Three.js raamistiku dokumentatsiooni uurimist ja esmast sissekodeeritud andmete visualiseerimist. Frontendi poolel tehti ära suur hulk tööd: dashboardile lisati projektide kuvamine, piirati sisselogimata kasutajate ligipääsu ning loodud sai uue õppekava leht koos päise, otsingu ja erinevate nuppude modaalidega. Arenduse käigus tekkis aga rollide kattuvus, mistõttu anti avalehe arendus ühelt liikmelt teisele üle ning vabanenud ressurss suunati uue õppekava lehe loomisele. Backendi osas tegeleti Firebase'i täiustamisega ning testiti edukalt Jacksoni teeki JSON-failide importimiseks, mis osutus projektile ideaalseks. Suurimaks tehniliseks takistuseks olid mitmed vead Git Bashis koodi kokkupanemisel (mergimisel), kuna tiimikaaslased tegid muudatusi samal ajal, kuid need lahendati käsitsi. Tööharjumuste osas alustati päeva produktiivselt dokumentatsiooni ja varasemate sissekannete GitHubi Wikisse kandmisega. Homme on plaanis testida JSON-failide eksportimist ning alustada selle funktsionaalsuse reaalset koodi lisamist projekti. 
+
+## 11. juuni
+Risto: Tegin enda JSONi testimise veebilehel võimaluse eksportida faili ning õppetulemuste sisu muuta. Lisasin ka võimaluse muuta avatud õppekava. Üritasin lisada midagi sarnast meie projektile, kuid meil on kõik lokaalne, nii et mul polnud võimalik seda teha. Uku ütles, et kuna tema ei jõudnud tulla, siis ta teeb selle kohta midagi päeva jooksul ning muud polnud võimalik teha. Kasutasin ülejäänud aega selleks, et lisada meeskonnaliikmete kokkuvõtted eelnevatele päeviku päevadele. 
+
+Markus: See päev tegin enamasti disaini nii, et kõik lehed näeksid adekvaatsed välja. Võtsin mingid elemendid lehtedelt ära, mis tegelt ei lähe vaja hoopis. 
+
+Sten: Tänane ülesanne oli mul lisada nuppudele funktsioone, kuid ei saanud seda teha, kuna backend ei olnud kooskõlas frontendiga. Mina koos Markusega proovisime nuputada välja, kuidas saaksime neid ühendada, kuid saime aru, et peame Ukult abi küsima, kes oli täna puudu. Parandasin Marcuse tehtud spiraali, pöörates seda 180 kraadi, kui ta lisas selle meie leheküljele ja lisasin sellele scrollamis funktsiooni.
+
+Uku: Tegelesin endiselt backendi täiustamisega, enne puudus Curriculum tabel täielikult, KnowBitid/SkillBitid viitasid CurriculumID-le aga tabelit ennast polnud. Lisaks kui enne kasutas Dashboard LocalStorage-i, siis nüüd on olemas täielik andmebaasiühendus.
+
+Marcus: Täna tegelesin edasi andmete visualiseerimisega. Alguses lõin andmete ühikud ja ühendused koonuse tasapinnale, kuid võttes inspiratsiooni netist otsustasin ka teise variatsiooni teha. Sellel on koonusele paigutatud toru ja toru ümber paigutatakse andmed ja sidemed, näeb ka palju viisakam välja. Push’isin ka visualisatsiooni lõpuks ühisesse repositooriumisse ning õnneks ei lennanud kogu asi vastu taevast. Nüüd on võimalik näha projekti lehel ka demo visualisatsiooni.
+
+Meeskond: Täna lõpetasime vaadete visuaalset osa ja lisasime näidis andmete visualisatsiooni projekti lehele. Tegelesime ka back-end’i ja front-end’i ühendamisega. Eelnevalt oli töövoog sujuv ning kõik said paralleelselt ülesandeid teha, kuid tasapisi jääb front-end arendajatel tööd vähemaks. Klienti pole veel saanud näha, kuigi oleme leppinud kokku korduvalt kohtumised.
+
