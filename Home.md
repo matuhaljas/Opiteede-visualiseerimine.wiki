@@ -97,3 +97,8 @@ Marcus: Täna tegelesin edasi andmete visualiseerimisega. Alguses lõin andmete 
 
 Meeskond: Täna lõpetasime vaadete visuaalset osa ja lisasime näidis andmete visualisatsiooni projekti lehele. Tegelesime ka back-end’i ja front-end’i ühendamisega. Eelnevalt oli töövoog sujuv ning kõik said paralleelselt ülesandeid teha, kuid tasapisi jääb front-end arendajatel tööd vähemaks. Klienti pole veel saanud näha, kuigi oleme leppinud kokku korduvalt kohtumised.
 
+## 12. juuni
+
+Marcus: Kavandasin tuleva nädala tegevusplaani. Varem oli kerge jagada ülesandeid, aga mida rohkem valmis saab seda rohkem tekib merge conflict’e ja üksteise järgi ootamist. Uurisin ka veel võimalusi visualiseerimiseks ja andmete töötlemiseks, kuid ainuüksi läbi dokumentatsiooni on raske mõista, millised raamistikud on modulaarsed.
+
+Meeskond: Leppisime eelneval päeval kokku, et meie sel päeval ei kohtu. Juht uuendas vabal ajal meie plaane ning uuris visualiseeringu võimalusi.
