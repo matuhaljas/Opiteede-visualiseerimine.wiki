@@ -85,6 +85,7 @@ Marcus: Päeva esimeses osas jagasin esimesed ülesanded päevaks, kellel oli ee
 Meeskond: Päev algas ühise koosolekuga, kus jagati päeva esimesed ülesanded, täiendati Scrumi paralleelseks tööks ning projektijuht alustas Three.js raamistiku dokumentatsiooni uurimist ja esmast sissekodeeritud andmete visualiseerimist. Frontendi poolel tehti ära suur hulk tööd: dashboardile lisati projektide kuvamine, piirati sisselogimata kasutajate ligipääsu ning loodud sai uue õppekava leht koos päise, otsingu ja erinevate nuppude modaalidega. Arenduse käigus tekkis aga rollide kattuvus, mistõttu anti avalehe arendus ühelt liikmelt teisele üle ning vabanenud ressurss suunati uue õppekava lehe loomisele. Backendi osas tegeleti Firebase'i täiustamisega ning testiti edukalt Jacksoni teeki JSON-failide importimiseks, mis osutus projektile ideaalseks. Suurimaks tehniliseks takistuseks olid mitmed vead Git Bashis koodi kokkupanemisel (mergimisel), kuna tiimikaaslased tegid muudatusi samal ajal, kuid need lahendati käsitsi. Tööharjumuste osas alustati päeva produktiivselt dokumentatsiooni ja varasemate sissekannete GitHubi Wikisse kandmisega. Homme on plaanis testida JSON-failide eksportimist ning alustada selle funktsionaalsuse reaalset koodi lisamist projekti. 
 
 ## 11. juuni
+
 Risto: Tegin enda JSONi testimise veebilehel võimaluse eksportida faili ning õppetulemuste sisu muuta. Lisasin ka võimaluse muuta avatud õppekava. Üritasin lisada midagi sarnast meie projektile, kuid meil on kõik lokaalne, nii et mul polnud võimalik seda teha. Uku ütles, et kuna tema ei jõudnud tulla, siis ta teeb selle kohta midagi päeva jooksul ning muud polnud võimalik teha. Kasutasin ülejäänud aega selleks, et lisada meeskonnaliikmete kokkuvõtted eelnevatele päeviku päevadele. 
 
 Markus: See päev tegin enamasti disaini nii, et kõik lehed näeksid adekvaatsed välja. Võtsin mingid elemendid lehtedelt ära, mis tegelt ei lähe vaja hoopis. 
@@ -102,3 +103,45 @@ Meeskond: Täna lõpetasime vaadete visuaalset osa ja lisasime näidis andmete v
 Marcus: Kavandasin tuleva nädala tegevusplaani. Varem oli kerge jagada ülesandeid, aga mida rohkem valmis saab seda rohkem tekib merge conflict’e ja üksteise järgi ootamist. Uurisin ka veel võimalusi visualiseerimiseks ja andmete töötlemiseks, kuid ainuüksi läbi dokumentatsiooni on raske mõista, millised raamistikud on modulaarsed.
 
 Meeskond: Leppisime eelneval päeval kokku, et meie sel päeval ei kohtu. Juht uuendas vabal ajal meie plaane ning uuris visualiseeringu võimalusi.
+
+## 15. juuni
+
+Risto: Päeva alguses laadisin üles eelmise nädala päeviku sissekanded. Siis lisasin Projektile JSONi/JSON-LD algelise import/eksport funktsionaalsuse. Edasi muutsin veidi Spiraalset vaadet ning tegin juurde Graafilise vaate. Lõpuks lisasin võimaluse visualiseerida ainult valitud õppeainet või siis kõiki aineid korraga. Tekkis korra probleeme githubiga, sest commiti lisades jäi üks JSONLD fail kausta sisse, mis tekitas veidi commiti ridade suurenemise. 
+
+Markus: Jäin haigeks seega seepäev liiga palju ei teinud. Alustasin uurimist, kuidas õppekavade jagamist korraldada nii, et kui kellelegi jagada, siis saadaks automaatselt emaili ka.
+
+Sten:  Seadistasin lokaalse arenduskeskkonna, luues frontendi kausta env.development.local faili, mis suunab API päringud Renderi backendi URL-ile. See võimaldas käivitada frontendi lokaalselt npm run dev käsuga ilma muudatusi serverisse laadimata. Lisasin spiraalvaatesse (TestProjectPage3.jsx) klikitava infopaneeli — vajutades pallile avaneb parempoolne paneel, mis näitab ühiku pealkirja, ainet ja kooliastet. Selleks täiendasin mesh.userData objekti description ja gradeLevel väljadega ning lisasin return-i vastava HTML-struktuuri. Uuendasin ka NewCurriculum.jsx failis details objekti, lisades description välja, et infopaneel saaks näidata ühiku kirjeldust.
+
+Uku: Tegelesin edasi backendi parandamisega. Render ei andnud tasuta tasemel püsivat PostgreSQL serverit vaikimisi, tegin vahetuse application.properties vaikeprofiiliks H2 in-memory andmebaasi + port muutus ${PORT:8090} et Render saaks oma porti määrata. Vana lokaalse PostgreSQL parool kadus koodist. Veel parandasin CORS wildcardi mis lõi 403 erroreid jne.
+
+Marcus: Panin meie lehe renderisse ülesse. Üleslaadimise käigus tekkis omajagu probleeme. Iga kord kui keegi muutis midagi ning tuli välja, et see oli vigane siis kõik jooksis kokku ja lehe deploy kukkus kokku. Kuna olen visualisatsiooni ümber teinud paar korda, siis näitasin ka kliendile eelnevaid versioone ning tuli välja, et kliendile meeldis eelmine variant visualisatsioonist. Väga hea, et olen alles hoidnud need ja mõtlesin kliendiga läbi rääkida.
+
+Meeskond: Oleme meeskonnaga liikunud kabinetti A439. Panime loodud projekti serverisse ülesse, tegelesime vigade parandamisega ja proovisime visualisatsiooni muutmist lisada projektile. Kohtusime kliendiga Google Meet’is, kus esitasime oma tehtud tööd. Meile üllatusena sobis kliendile ainult andmete visualiseerimine. Tähendab, et me ei pea looma funktsionaalsust uute ühikute loomiseks ja muutmiseks.
+
+## 16. juuni
+
+Risto: Jäin pool päeva rühmalt eemale, sest pidin OOP järeleksamit tegema. Tegin projektil paar väikest parandust, kuid töö on enamasti tehtud ning allesjäänud tegevused on vähesed.
+
+Markus: Jätkasin emailiga jagamise funktsionaalsuse kallal töötamist. Tegin emaili, millega hakkame kirju saatma. Frontend näitas alati, et kutse on saadetud kuigi emaili ei olnud läinud. 
+
+Sten: Eemaldasin eelneval päeval pushitud muudatused, kuna need lõhkusid backendi funktsionaalsuse spiraalil.
+
+Uku: Tegin meie kogu codebase’le Claude AI abiga täieliku cybersecurtiy auditi (staatiline koodianalüüs, githubi ajaloo skaneerimine, QWASP 10-point kontroll). Ilmnes mitu viga, näiteks oli Renderi andmebaasi salasõna ja kasutajanimi Githubi plaintextina üles laetud, backend oli autentimata, mis oleks võimaldanud ükskõik kellel andmeid lisada/kustutada jne. 
+
+Marcus: Lõpetasin visualisatsiooni väljatöötamise. Disain meeldib ülejäänud rühmale ka. Muutsin visualisatsiooni ka modulaarseks olenevalt andmete suurusest, õnneks polnud vaja palju ümber teha. Kindlalt sisse kodeeritud suurused tuli ära muuta ja edastada projekti lehele.
+
+Meeskond: Tegelesime visualisatsiooni disainiga, JSON faili importimisega ja andmete konteksti esitamiseks kõrvalpaneelil. Oleme juba jõudnud nii kaugele projektis, et ei saa enam üksi paralleelselt teha, aga tänu sellele on arutelu elavam ja anname pidevalt üksteisele tagasisidet.
+
+## 17. juuni
+
+Risto: Kuna tegime uue faili visualiseeringu jaoks, siis lisasin vanalt faililt funktsionaalsuse õppekava valimiseks ning veel siis nupu kaamera algsesse asendisse liigutamiseks. Neid polnud võimalik testida, kuna Uku uued turvalisuse muudatused tegid backendi katki. Hiljem, kui Uku sai Renderis backendi tööle, lisasin juurde võimaluse ainult näidata valitud õppeainet või siis otsingukarbis vastava tekstiga õppetulemust.
+
+Markus: Jätkasin emaili funktsiooniga, aga sellepärast tekkis mitu errorit ja otsustasime sellega mitte edasi minna. 
+
+Sten: Lisasin spiraalile külgriba. Ei saanud midagi edasi teha, kuna backendis tekkis mitu erinevat errorit.
+
+Uku: Tegelesin peamiselt eri backendi-poolsete errorite fiximisega, näiteks oli selline error nagu PSQLException: password authentication failed eriti tülikas, põhjuseks oli see, et application-prod.properties defineerib jwt.secret=${JWT_SECRET} ilma vaikeväärtuseta. Renderis polnud JWT_SECRET env muutuja seatud, aga ma arvasin alguses tükk aega, et probleem on mõnes koodijupis. Sellest õppisin, et lahendus probleemile võib teinekord olla palju lihtsam kui arvad.
+
+Marcus: Parandasin vea, kus spiraal uuendab ja keerleb iga kord kui kirjutada täht. Lahendasin meeskonnaga ilmnenud probleeme meili väljastamises, projektide sisse laadimises ja projekti loomises.
+
+Meeskond: Lisasime projekti vaatele teemade seletuseks külgriba. Proovides tööle saada meili väljastamist ja koodi turvalisust täiendades ilmes mitu viga, nii et tegelesime suurema osa päevast koodivigade parandamisega. Mõtlesime vahel ka tagasi minna punkti, kus leht töötas ja ära jätta lisatud osad, kuid meeskonna kangekaelsus ei lubanud sellel juhtuda. Kui saime viimaks tööle, siis lisasime mõned funktsionaalsused juurde, mida polnud parandamise ajal kontrollida.
