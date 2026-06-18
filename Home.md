@@ -110,7 +110,7 @@ Risto: Päeva alguses laadisin üles eelmise nädala päeviku sissekanded. Siis 
 
 Markus: Jäin haigeks seega seepäev liiga palju ei teinud. Alustasin uurimist, kuidas õppekavade jagamist korraldada nii, et kui kellelegi jagada, siis saadaks automaatselt emaili ka.
 
-Sten:  Seadistasin lokaalse arenduskeskkonna, luues frontendi kausta env.development.local faili, mis suunab API päringud Renderi backendi URL-ile. See võimaldas käivitada frontendi lokaalselt npm run dev käsuga ilma muudatusi serverisse laadimata. Lisasin spiraalvaatesse (TestProjectPage3.jsx) klikitava infopaneeli — vajutades pallile avaneb parempoolne paneel, mis näitab ühiku pealkirja, ainet ja kooliastet. Selleks täiendasin mesh.userData objekti description ja gradeLevel väljadega ning lisasin return-i vastava HTML-struktuuri. Uuendasin ka NewCurriculum.jsx failis details objekti, lisades description välja, et infopaneel saaks näidata ühiku kirjeldust.
+Sten: Seadistasin lokaalse arenduskeskkonna, luues frontendi kausta env.development.local faili, mis suunab API päringud Renderi backendi URL-ile. See võimaldas käivitada frontendi lokaalselt npm run dev käsuga ilma muudatusi serverisse laadimata. Lisasin spiraalvaatesse (TestProjectPage3.jsx) klikitava infopaneeli — vajutades pallile avaneb parempoolne paneel, mis näitab ühiku pealkirja, ainet ja kooliastet. Selleks täiendasin mesh.userData objekti description ja gradeLevel väljadega ning lisasin return-i vastava HTML-struktuuri. Uuendasin ka NewCurriculum.jsx failis details objekti, lisades description välja, et infopaneel saaks näidata ühiku kirjeldust.
 
 Uku: Tegelesin edasi backendi parandamisega. Render ei andnud tasuta tasemel püsivat PostgreSQL serverit vaikimisi, tegin vahetuse application.properties vaikeprofiiliks H2 in-memory andmebaasi + port muutus ${PORT:8090} et Render saaks oma porti määrata. Vana lokaalse PostgreSQL parool kadus koodist. Veel parandasin CORS wildcardi mis lõi 403 erroreid jne.
 
@@ -145,3 +145,76 @@ Uku: Tegelesin peamiselt eri backendi-poolsete errorite fiximisega, näiteks oli
 Marcus: Parandasin vea, kus spiraal uuendab ja keerleb iga kord kui kirjutada täht. Lahendasin meeskonnaga ilmnenud probleeme meili väljastamises, projektide sisse laadimises ja projekti loomises.
 
 Meeskond: Lisasime projekti vaatele teemade seletuseks külgriba. Proovides tööle saada meili väljastamist ja koodi turvalisust täiendades ilmes mitu viga, nii et tegelesime suurema osa päevast koodivigade parandamisega. Mõtlesime vahel ka tagasi minna punkti, kus leht töötas ja ära jätta lisatud osad, kuid meeskonna kangekaelsus ei lubanud sellel juhtuda. Kui saime viimaks tööle, siis lisasime mõned funktsionaalsused juurde, mida polnud parandamise ajal kontrollida.
+
+## 18. juuni
+
+Risto: Tegin korda Raycasteril viga, kus näitas spiraali joonel hiirt peal hoides “undefined õpitulemust”. Tegin readme failile paar muudatust ning laadisin üles kuvatõmmised projekti vaadetest ning töölauast.
+
+Markus: Tegelesin jagamise funktsiooniga. Lisasin dashboardile “Minuga jagatud projektid”. Testisin, kas see töötas- õnneks töötas. Lisasin õppekavadele kustutamise ka. 
+
+Sten: Kuna jõudsin päeva teises pooles kohale, oli enamik arendusest juba tehtud. Tegin esitluse ära. 
+
+Uku: Tegin uue cybersecurity auditi Claude Code’i abiga, tegin vähemalt määral ka manuaalset website’i testimist. Vaatasin veelkord üle valmis backendi koodi.
+
+Marcus: Täitsin päevikut ja täiendasin GitHub repositooriumit litsensi ja README-ga. kaotasin 2 mängu omoggles
+
+Meeskond: Lõpetasime arenduse. Lisasime veel projektide kustutamise. Tegelesime suurema osa päevast testimisega ja dokumentatsiooni loomisega. Keegi ei julgenud hakata suuri muutusi tegema enne lõppu, kartes, et keerame terve rakenduse pahupidi. Mõistsime, et oleme üsnagi rahul loodud lehega ja arenduse protsessiga. 
+
+## Kokkuvõte:
+
+Risto: Mina peamiselt tegelesin backendis imporditud informatsiooni ühendamisega frontendi vaadetega. Kõige tähtsaim hetk minu jaoks oli Jacksoni teegi testimine ja selle sobivuse kinnitamine JSON-LD faili importimiseks 10. juunil. See vähendas pingetunnet, kuna eelneval päeval olid kliendi jagatud faili andmete erinevuste tõttu suured probleemid, ning selle teegi edukas leidmine ja testimine pani aluse kogu projekti põhifunktsionaalsuse ehitamisele. 
+Kolm peamist mõtet, mida ma projektil osaledes õppisin, olid:
+1. Andmevahetusvormingute käsitlemine ja teekide leidmine/kasutamine - kuidas importida ja eksportida JSON/JSON-LD faile ning kuidas valida ja testida sobivat programmeerimisteeki andmete töötlemiseks.
+2. Tiimitöö ja dokumenteerimine - kuidas toimib Scrumi plaanide tegemine, rollide jaotus, meeskonnaliikmete vaheline kommunikatsioon ning pidev projektipäeviku ja GitHub Wiki haldamine.
+3. Kasutajaliidese arendus ja vigade silumine - kuidas luua andmete visualiseerimiseks erinevaid vaateid (graafiline ja spiraalne vaade), lisada interaktiivseid funktsioone (otsing, kaamera liigutamine) ning lahendada jooksvalt tekkivaid koodivigu.
+
+Markus: 
+Tegelesin palju jagamise funktsiooniga ning minu tähtsaim hetk oli siis, kui rakendus päriselt Renderis tööle läks ja sai esimest korda teise kasutajaga õppekava jagada. 
+Õppisin seda, et:
+1. Vigade otsimine võtab palju rohkem aega kui koodi kirjutamine.
+2. Meeskonnatöös on kommunikatsioon sama oluline kui tehniline oskus — kui kolleeg muudab koodi ilma teist teavitamata, tekivad konfliktid.
+3. Lokaalses keskkonnas toimiv rakendus käitub tootmises hoopis teisiti — probleemid ilmnevad alles päris serveris.
+
+
+Sten: Töötasin projekti frontendiga, vastutasin põhiliselt "Uus õppekava" lehe ja “Avalehe” eest, mis ühendab backendiga ja kuvab spiraalvaate. Lisasin spiraalile klikitava infopaneeli, mis näitab valitud ühiku andmeid. See õpetas mulle palju, sest ma polnud varem päris backendiga ühendatud lehti teinud ja arusaamine kuidas frontend ja backend omavahel suhtlevad tuli praktika käigus. Samuti sain kogemust meeskonnatööga, kus mitu inimest töötavad samal ajal samades failides ja erroreid tuleb rahulikult lahendada. Kõige olulisem sündmus praktika vältel oli hetk, kui infopaneel esimest korda töötas, vajutasin spiraalil pallile ja ekraanile ilmus päris info backendist. Selleks hetkeks olin juba tükk aega lokaalse keskkonna seadistamisega vaeva näinud, nii et tulemus tuli ootamatult hea. 
+Kolm peamist mõtet, mida praktikalt kaasa võtsin: 
+1. Kuidas frontend ja backend omavahel suhtlevad ja kuidas seda lokaalselt testida ilma serverisse laadimata. 
+2. Meeskonnatöö käigus õppisin, et merge konfliktid on vältimatud ja neid tuleb rahulikult lahendada, mitte paanitseda. 
+3. Arenduses läheb palju aega keskkonna seadistamisele ja vigade otsimisele, see on normaalne osa tööst, mitte märk et midagi on valesti.
+
+Uku: Tegelesin projekti backendi arenduse ja infrastruktuuriga. Kõige olulisem hetk minu jaoks oli 16. juunil Claude AI abiga tehtud täielik cybersecurity audit, mis paljastas mitu tõsist turvanõrkust — näiteks oli Renderi andmebaasi salasõna Githubis plaintextina ja backend oli täielikult autentimata. See näitas, kui oluline on turvalisusele mõelda juba arenduse käigus, mitte alles lõpus.
+Kolm peamist mõtet, mida ma projektil osaledes õppisin, olid:
+1. Backendi infrastruktuuri ülesseadmine ja haldamine — kuidas seadistada Spring Booti ja PostgreSQL-i, teha andmebaasivahetusi (PostgreSQL-ilt H2-le), lahendada CORS-i ja keskkonna seadistusega seotud probleeme ning kohandada rakendust pilveplatvormile (Render) sobivaks. 
+2. Turvaauditeerimine ja turvanõrkuste tuvastamine — kuidas viia AI tööriistade abiga läbi koodibaasi turvaauditit (staatiline analüüs, OWASP kontroll, Githubi ajaloo skaneerimine) ning miks on oluline juba varakult jälgida, et paroolid ja võtmed ei satuks avalikku repositooriumisse. 
+3. Probleemide süstemaatiline lahendamine — kuidas debuggida keerulisi keskkonnavigu (nt JWT_SECRET puudumine Renderis, mis maskeerus andmebaasi autentimise veana), millest õppisin, et lahendus võib teinekord olla palju lihtsam kui esialgu arvad.
+
+Marcus: Arvan, et kõige olulisem hetk oli minu jaoks see, kui klient vaatas üle mu loodud andmete visualiseeringu ja oli rahul sellega. Töötasin selle kallal terve esimese nädala ja see tähendas, et tehtud töö ei olnud ilma asjata. 
+Suvepraktika õpetas mulle, et 
+1. Projektijuht peab eelkõige hästi mõistma projekti loomust. 
+2. Oluline on ka baastasandil mõista mida teised kirjutavad, et teha enda funktsioonid selle järgi. 
+3. On vaja luua piisavalt ülesandeid nii frontend kui ka backend arendajatele valmis, muidu oodatakse teiste järgi ja tööjõud läheb raisku. Olles ühes kabinetis koos hakkavad need kellel igav on teistega lobisema, kellel vaja tööd teha.
+
+Meeskonna analüüs: Meeskonnatöö sujus eelkõige tänu sellele, et meeskond sai üksteisega hästi läbi. Esimesel nädalal oli töö jaotatud hästi ning kõik said paralleelselt üksteisega tööd teha. Teisel nädalal hakkasid juba merge errorid ilmnema ja liikmed koondusid rohkem ühe arvuti taha arutama. Meeskond oli rahul tööde jaotusega ning kõik tundsid, et said piisavalt teha ilma, et keegi oleks ülekoormatud olnud. Kindlalt pole võimalik öelda, et kas teeksime midagi teisiti järgmine kord, sest praegune süsteem töötas ja me pole kogenud tõhusamaid viise. 
+Kindlasti miski, mis mõjutas meeskonda positiivselt oli eraldi kabinetti liikumine. Saime olla mugavamas keskkonnas ja arutada arendust elavamalt. Saime ülesanded jaotatud nii et kõik olid rahul ülesandega, mida täitma peavad. Nii oli terve meeskond pühendunud oma ülesannete täitmisele. Arenduse käigus meeldis kõigile koos aega veeta ja aeg-ajalt suhelda nii et meeleolu oli positiivne ka hetkedel, kus rakendus jooksis kokku tundide kaupa.
+Üks peamine probleem, millega seisime silmitsi oli see, et keegi arvas, et oskab teha muudatuse kellegi teise kirjutatud koodi. Pärast muutust ei saanud kumbki millestki aru, mis koodis toimub. Liikmed tõid välja, et oleks võinud varem liikuda teise kabinetti, sest kõigil olid esimese päeva lõpuks kaelad kanged. Terve päev läks ka kaotsi selle tõttu, et keegi force pushis oma koodi Githubi ja see kustutas teiste kirjutatud koodi osaliselt. Edaspidi teame force pushi mitte kasutada ilma teiste nõusolekuta. 
+
+Hinnang meeskonnale: 
+
+Marcus: 20%
+Sten: 20%
+Uku: 20%
+Markus: 20%
+Risto: 20%
+
+Usume, et kõik tegid piisavalt tööd, sest eeldasimegi, et projekt ei saa arenduse käigus täielikult valmis. Lõpetades käesoleva ülesande võttis iga liige kohe järgmise ette. Nii panustasid kõik pidevalt. Meil ei olnud eeldust kui palju peaks keegi suutma ära teha arenduse käigus.
+
+### Töötav lehe link: https://opiteede-visualiseerimine-uvhe.onrender.com/
+
+
+Soovitused järgmiseks aastaks:
+1. Planeerige töö kohe esimestel päevadel põhjalikult läbi. Pange paika meeskonnaliikmete rollid, töökorraldus ja eesmärgid. Hästi läbimõeldud algus säästab hiljem palju aega.
+2. Jagage ülesanded võimalikult selgelt ära. Määrake varakult, kes tegeleb frontendiga, backendiga, projektijuhtimise ja testimisega. Samas olge alati valmis üksteist aitama.
+3. Ärge jätke kliendiga suhtlemist viimasele hetkele. Kohtumised tuleks võimalusel kokku leppida varakult ning olulised küsimused kohe ära küsida. Meil tekkisid viivitused, sest kliendi sisendit ei olnud varem.
+4. Dokumenteerige kogu arendusprotsess jooksvalt. Ärge jätke päevikuid, Scrumi ega ülejäänud dokumentatsiooni viimastele päevadele.
+5. Hakake tehnilisi keskkondi võimalikult vara seadistama. Frontend, backend, andmebaas ja muude teenuste seadistamine võib võtta oodatust kauem.
+6. Jätke piisavalt aega tekkinud vigade ja probleemide lahendamiseks.
