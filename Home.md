@@ -208,10 +208,12 @@ Risto: 20%
 
 Usume, et kõik tegid piisavalt tööd, sest eeldasimegi, et projekt ei saa arenduse käigus täielikult valmis. Lõpetades käesoleva ülesande võttis iga liige kohe järgmise ette. Nii panustasid kõik pidevalt. Meil ei olnud eeldust kui palju peaks keegi suutma ära teha arenduse käigus.
 
-### Töötav lehe link: https://opiteede-visualiseerimine-uvhe.onrender.com/
+### Lingid:
+* Töötav lehe link: https://opiteede-visualiseerimine-uvhe.onrender.com/
+* Sissejuhatus Infosüsteemidesse: https://docs.google.com/document/d/1_EV6Jm7vSPVkUnkQyyAZg2PCI7W-6Rwk3Wnu4FQF2Pc/edit?usp=sharing
+* Interaktsioonidisain: https://docs.google.com/document/d/1ZJQbEL-KRe3Qqeeda-K3yWhsQPdXp-E77l_GUkSRFVk/edit?usp=sharing
 
-
-Soovitused järgmiseks aastaks:
+### Soovitused järgmiseks aastaks:
 1. Planeerige töö kohe esimestel päevadel põhjalikult läbi. Pange paika meeskonnaliikmete rollid, töökorraldus ja eesmärgid. Hästi läbimõeldud algus säästab hiljem palju aega.
 2. Jagage ülesanded võimalikult selgelt ära. Määrake varakult, kes tegeleb frontendiga, backendiga, projektijuhtimise ja testimisega. Samas olge alati valmis üksteist aitama.
 3. Ärge jätke kliendiga suhtlemist viimasele hetkele. Kohtumised tuleks võimalusel kokku leppida varakult ning olulised küsimused kohe ära küsida. Meil tekkisid viivitused, sest kliendi sisendit ei olnud varem.
